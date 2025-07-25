@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-gray-200">
+<div class="container">
+    <div class="text-gray-900 ">
+        <div class="p-4 flex">
+            <h1 class="text-3xl">
+                هزینه دستور پخت
+            </h1>
+        </div>
+        <div>
+            <button onclick="addRow()"
+                    class="bg-green-500 hover:bg-green-700 text-white px-4 py-2 rounded mt-4">
+                افزودن ردیف
+            </button>
+        </div>
+        <div class="px-3 py-4 flex justify-center">
+            <table class="w-full text-md bg-white shadow-md rounded mb-4">
+                <thead>
+                <tr class="border-b">
+                    <th class="text-right p-3 px-5">نام کالا	</th>
+                    <th class="text-right p-3 px-5">قیمت خرید به ریال</th>
+                    <th class="text-right p-3 px-5">حجم یا تعداد (کل)</th>
+                    <th class="text-right p-3 px-5">میزان مصرفی</th>
+                    <th>حذف</th>
+                </tr>
+                </thead>
+                <tbody id="table-body">
+                <tr class="border-b hover:bg-orange-100 bg-gray-100">
+                    <td class="p-3 px-5"><input type="text" value="" placeholder="نام کالا" class="bg-transparent"></td>
+                    <td class="p-3 px-5"><input  placeholder="قیمت خرید به ریال" class="bg-transparent" oninput="formatPriceInput(this)"></td>
+                    <td class="p-3 px-5"><input type="text" oninput="formatPriceInput(this)" placeholder="حجم یا تعداد (کل)" class="bg-transparent"></td>
+                    <td class="p-3 px-5"><input type="text" oninput="formatPriceInput(this)" placeholder="میزان مصرفی" class="bg-transparent"></td>
+                    <td class="p-3 px-5">
+                        <button type="button" onclick="deleteRow(this)"
+                                class="text-sm bg-red-500 hover:bg-red-700 text-white py-1 px-2 rounded">
+                            حذف
+                        </button>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+        <div>
+            <button  onclick="calculateCosts()"
+                    class="bg-green-500 hover:bg-green-700 text-white px-4 py-2 rounded mt-4">
+                محاسبه
+            </button>
+        </div>
+    </div>
+</div>
+<script src="assets/js/main.js">
+
+</script>
+</body>
+</html>

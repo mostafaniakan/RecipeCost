@@ -1,0 +1,14 @@
+{
+  "name": "taktheme",
+  "version": "1.0.0",
+  "description": "Taktheme Default Theme",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx tailwindcss -i assets/css/index.scss -o assets/css/style.css --watch --minify"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.4"
+  }
+}
